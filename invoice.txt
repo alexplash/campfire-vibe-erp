@@ -1,0 +1,19 @@
+
+Client = {
+    name: string,
+    email: string
+}
+
+
+invoice = {
+    client: Client,
+    invoice_date: string,
+    due_date: string,
+    ship_adr: string,
+    items: {
+        product: string,
+        rate: float,
+        quantity: float
+        tax: float
+    }
+}
